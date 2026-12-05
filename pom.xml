@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.poketdev</groupId>
+  <artifactId>flatratemath</artifactId>
+  <version>1.0.0</version>
+  <name>flatratemath</name>
+  <description>Pricing math for flat-rate software development subscriptions: published plan data, month-window cost math, and a fully-loaded senior-hire benchmark for the buy-vs-hire comparison.</description>
+  <url>https://www.poketdev.com</url>
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://opensource.org/licenses/MIT</url>
+    </license>
+  </licenses>
+  <scm>
+    <url>https://github.com/scrapertweeter3-prog/flatratemath-clj</url>
+  </scm>
+</project>
